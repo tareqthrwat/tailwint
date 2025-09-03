@@ -1,7 +1,7 @@
 import Header from './Headar.jsx'
 import { LuCalendarSearch } from "react-icons/lu";
 import { PiBracketsCurlyBold } from "react-icons/pi";
-import { BiSolidTimer , BiSolidVector } from "react-icons/bi";
+import { BiSolidTimer  } from "react-icons/bi";
 import { TfiPencilAlt } from "react-icons/tfi";
 import { SlDocs } from "react-icons/sl";
 import { GiResize } from "react-icons/gi";
@@ -13,11 +13,11 @@ import { IoTerminal } from "react-icons/io5";
 export default function Sectionoun() {
     return (
         <>
-            <div className='w-full  bg-gradient-to-b from-[#04091B] to-[#091540]  flex items-center justify-center'>
+            <div className='w-full  bg-gradient-to-b from-[#04091B] to-[#091540] flex  items-center justify-center'>
                 <section className=" container">
                     <Header />
                     <div className='mt-5 p-14'>
-                        <div className='flex items-center justify-between ' >
+                        <div className='flex items-center  md:justify-between  flex-wrap gap-5 ' >
                             <h1 className='text-4xl text-blue-50'>Extensions List</h1>
                             <div className='flex gap-2'>
                                 <button className='bg-[#F25C54] p-2.5 rounded-2xl' >All</button>
@@ -27,9 +27,9 @@ export default function Sectionoun() {
                             </div>
                         </div>
                         <div className=' mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4'>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl p-4 '>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
-                                    <div className='p-2 bg-[#BFD8BD] w-14  rounded-2xl h-14 ' >
+                                    <div className='p-2 bg-[#BFD8BD] w-14 rounded-2xl  h-14 ' >
                                         <LuCalendarSearch className='text-4xl' />
                                     </div>
                                     <div className='p-2 ml-1'>
@@ -47,7 +47,7 @@ export default function Sectionoun() {
                                     </label>
                                 </div>
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#A9D6E5] w-14  rounded-2xl h-14 ' >
                                         <PiBracketsCurlyBold className='text-4xl' />
@@ -68,7 +68,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#FFCFD2] w-14  rounded-2xl h-14 ' >
                                         <BiSolidTimer className='text-4xl' />
@@ -89,7 +89,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#F1C0E8] w-14  rounded-2xl h-14 ' >
                                         <TfiPencilAlt className='text-4xl' />
@@ -110,7 +110,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#CFBAF0] w-14  rounded-2xl h-14 ' >
                                         <SlDocs className='text-4xl' />
@@ -131,7 +131,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#A3C4F3] w-14  rounded-2xl h-14 ' >
                                         <GiResize className='text-4xl' />
@@ -152,7 +152,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#90DBF4] w-14  rounded-2xl h-14 ' >
                                         < MdEditDocument className='text-4xl' />
@@ -173,7 +173,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#B8B8FF] w-14  rounded-2xl h-14 ' >
                                         <BsGrid1X2Fill  className='text-4xl' />
@@ -194,7 +194,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#98F5E1] w-14  rounded-2xl h-14 ' >
                                         <HiColorSwatch  className='text-4xl' />
@@ -215,7 +215,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#A3C4F3] w-14  rounded-2xl h-14 ' >
                                         <FcBrokenLink className='text-4xl' />
@@ -236,7 +236,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#8EECF5] w-14  rounded-2xl h-14 ' >
                                         <MdDocumentScanner className='text-4xl' />
@@ -257,7 +257,7 @@ export default function Sectionoun() {
                                 </div>
 
                             </div>
-                            <div className='h-[200px] bg-[#202535] rounded-2xl '>
+                            <div className='h-[200px] bg-[#202535] rounded-2xl  p-4'>
                                 <div className='p-2 flex gap-2 items-center justify-center'>
                                     <div className='p-2 bg-[#A3C4F3] w-14  rounded-2xl h-14 ' >
                                         <IoTerminal className='text-4xl' />
